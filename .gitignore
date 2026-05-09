@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Temporarily extracted files
+extracted_pdf.txt
+fire_evac_report3333 (1).pdf
